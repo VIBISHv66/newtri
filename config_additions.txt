@@ -1,0 +1,18 @@
+// ---- ADD THESE LINES to the bottom of your config.php (before any closing tag), then fill the values ----
+
+// Address where the certificate pages are published. Needed so the links in emails/WhatsApp work for students.
+// While testing on your laptop leave it empty; when the site is on real hosting, set it, e.g. 'https://newtritechnologies.com/certs'
+$BASE_URL = '';
+
+// Email (Gmail). Use a Gmail "App password" (16 letters), NOT your normal Gmail password.
+$SMTP_HOST = 'smtp.gmail.com';
+$SMTP_PORT = 465;
+$SMTP_USER = 'newtritechnologies@gmail.com';
+$SMTP_PASS = 'PASTE-16-LETTER-APP-PASSWORD';
+$SMTP_FROM_NAME = 'NEWTRI Technologies';
+
+// WhatsApp Business Cloud API (optional - leave empty to keep the manual WhatsApp button)
+$WA_TOKEN = '';                      // permanent access token from Meta
+$WA_PHONE_ID = '';                   // WhatsApp phone number ID from Meta
+$WA_TEMPLATE = 'certificate_ready';  // approved template name
+$WA_LANG = 'en';
